@@ -1,0 +1,692 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-15T14:06:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 802391599,
+      "lat": 10.9942386,
+      "lon": 76.9631793,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Manikoondu",
+        "name:ta": "\u0bae\u0ba3\u0bbf\u0b95\u0bcd\u0b95\u0bc2\u0ba3\u0bcd\u0b9f\u0bc1",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 802391603,
+      "lat": 10.9938921,
+      "lon": 76.9632512,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Town Hall",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 803271929,
+      "lat": 10.9962311,
+      "lon": 76.9681435,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Coimbatore Railway Station",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 803272045,
+      "lat": 10.9962357,
+      "lon": 76.9679417,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Coimbatore Railway Station",
+        "public_transport": "platform",
+        "wheelchair": "yes",
+        "wikidata": "Q3532594",
+        "wikipedia": "en:Coimbatore Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 832770142,
+      "lat": 11.0169309,
+      "lon": 76.9591371,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Power House",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 832782163,
+      "lat": 11.0193898,
+      "lon": 76.9637132,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Karpakam Complex",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1051328381,
+      "lat": 10.9953978,
+      "lon": 76.9666408,
+      "tags": {
+        "foot": "yes",
+        "name": "Coimbatore Junction Back Entrance",
+        "railway": "train_station_entrance"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1468093950,
+      "lat": 11.0002287,
+      "lon": 76.9493357,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "local_ref": "Gandhi park bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1468093966,
+      "lat": 11.0155077,
+      "lon": 76.9546075,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "local_ref": "Vadakovai",
+        "name": "Vadakovai",
+        "name:ta": "\u0bb5\u0b9f\u0b95\u0bcb\u0bb5\u0bc8",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1473814193,
+      "lat": 11.0089396,
+      "lon": 76.9671695,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1473814197,
+      "lat": 11.0061461,
+      "lon": 76.9664104,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1473814211,
+      "lat": 11.010206,
+      "lon": 76.9670675,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474451347,
+      "lat": 11.0004858,
+      "lon": 76.9674362,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Collectorate office",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474491000,
+      "lat": 10.9953157,
+      "lon": 76.9595665,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bison Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474491015,
+      "lat": 11.0018007,
+      "lon": 76.9686832,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "DSP",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474803278,
+      "lat": 10.9921563,
+      "lon": 76.9598858,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ganesh Medicals",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474803279,
+      "lat": 10.9930561,
+      "lon": 76.9596779,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Prakasam",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1474818989,
+      "lat": 10.9967735,
+      "lon": 76.9589148,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4292832671,
+      "lat": 11.0065532,
+      "lon": 76.9556185,
+      "tags": {
+        "name": "Poomarket",
+        "name:ta": "\u0baa\u0bc2 \u0bae\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bc6\u0b9f\u0bcd",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4523435051,
+      "lat": 11.0183356,
+      "lon": 76.9557215,
+      "tags": {
+        "internet_access": "no",
+        "name": "Coimbatore North",
+        "name:en": "Coimbatore North",
+        "name:hi": "\u0915\u094b\u092f\u092e\u094d\u092c\u091f\u0942\u0930 \u0928\u093e\u0930\u094d\u0925",
+        "name:ml": "\u0d15\u0d4b\u0d2f\u0d2e\u0d4d\u0d2a\u0d24\u0d4d\u0d24\u0d42\u0d7c \u0d35\u0d1f\u0d15\u0d4d\u0d15\u0d4d",
+        "name:ta": "\u0b95\u0bc7\u0bbe\u0baf\u0bae\u0bcd\u0baa\u0bc1\u0ba4\u0bcd\u0ba4\u0bc2\u0bb0\u0bcd \u0bb5\u0b9f\u0b95\u0bcd\u0b95\u0bc1",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CBF",
+        "source": "survey",
+        "wikidata": "Q5141508",
+        "wikipedia": "en:Coimbatore North Junction railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4711638799,
+      "lat": 11.007877,
+      "lon": 76.9506689,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "RS Puram",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5300436247,
+      "lat": 10.9895655,
+      "lon": 76.9610949,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ukkadam bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5300436248,
+      "lat": 11.0202445,
+      "lon": 76.9526709,
+      "tags": {
+        "alt_name": "TVS bus stop",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "highway:ta": "\u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1_\u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "name": "Avinashilingam University Bus Stop",
+        "name:ta": "\u0b85\u0bb5\u0bbf\u0ba9\u0bbe\u0b9a\u0bbf\u0bb2\u0bbf\u0b99\u0bcd\u0b95\u0bae\u0bcd \u0baa\u0bb2\u0bcd\u0b95\u0bb2\u0bc8\u0b95\u0bcd\u0b95\u0bb4\u0b95\u0bae\u0bcd \u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5300436333,
+      "lat": 11.0160188,
+      "lon": 76.954308,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "highway:ta": "\u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1_\u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "name": "North Coimbatore Bus Stop",
+        "name:ta": "\u0bb5\u0b9f\u0b95\u0bcb\u0bb5\u0bc8 \u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5300436492,
+      "lat": 11.0025046,
+      "lon": 76.9558299,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sukruvarpet bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5300436521,
+      "lat": 11.0060914,
+      "lon": 76.9554946,
+      "tags": {
+        "alt_name:ta": "\u0bae\u0bb2\u0bb0\u0bcd \u0b85\u0b99\u0bcd\u0b95\u0bbe\u0b9f\u0bbf \u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "highway:ta": "\u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1_\u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "name": "Flower Market bus stop",
+        "name:ta": "\u0baa\u0bc2 \u0bae\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bc6\u0b9f\u0bcd \u0baa\u0bc7\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bae\u0bcd",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5325622722,
+      "lat": 11.019911,
+      "lon": 76.9706335,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5325645821,
+      "lat": 11.0155588,
+      "lon": 76.9536315,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "vadakovai",
+        "name:ta": "\u0bb5\u0b9f\u0b95\u0bcb\u0bb5\u0bc8",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5325755528,
+      "lat": 11.0164133,
+      "lon": 76.97785,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5325755633,
+      "lat": 11.0161571,
+      "lon": 76.9769892,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6138341741,
+      "lat": 10.9954966,
+      "lon": 76.9607386,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Five Corner",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6153156192,
+      "lat": 11.0195341,
+      "lon": 76.9532472,
+      "tags": {
+        "alt_name": "avinashilingam university",
+        "bus": "yes",
+        "name": "TVS",
+        "name:ta": "\u0b85\u0bb5\u0bbf\u0ba9\u0b9a\u0bbf\u0bb2\u0bbf\u0b99\u0bcd\u0b95\u0bae\u0bcd \u0b95\u0bb2\u0bcd\u0bb2\u0bc2\u0bb0\u0bbf",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6153156193,
+      "lat": 11.0099754,
+      "lon": 76.955229,
+      "tags": {
+        "bus": "yes",
+        "name": "crosscut",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6153156194,
+      "lat": 11.0145077,
+      "lon": 76.9549702,
+      "tags": {
+        "alt_name": "central theater",
+        "alt_name:ta": "\u0b9a\u0bc6\u0ba9\u0bcd\u0b9f\u0bcd\u0bb0\u0bb2\u0bcd \u0ba4\u0bbf\u0baf\u0bc7\u0b9f\u0bcd\u0b9f\u0bb0\u0bcd",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "North coimbatore",
+        "name:ta": "\u0bb5\u0b9f \u0b95\u0bcb\u0bb5\u0bc8",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8519292752,
+      "lat": 11.0003229,
+      "lon": 76.950715,
+      "tags": {
+        "name": "Gandhipark",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8519292753,
+      "lat": 11.0025927,
+      "lon": 76.9667017,
+      "tags": {
+        "name": "Uppilipalayam",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8519311357,
+      "lat": 11.0054467,
+      "lon": 76.9551867,
+      "tags": {
+        "name": "Flower market",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9921938857,
+      "lat": 11.0205914,
+      "lon": 76.9709694,
+      "tags": {
+        "bus": "yes",
+        "name": "GP Hospital Bus Stop",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9921938858,
+      "lat": 11.0202047,
+      "lon": 76.9670898,
+      "tags": {
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "kalyan jewellers bus stop",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9921938862,
+      "lat": 11.0196386,
+      "lon": 76.9593056,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Power House Bus Stop",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9921938865,
+      "lat": 11.0143193,
+      "lon": 76.9668131,
+      "tags": {
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Coimbatore Gandhipuram Mofussil Bus Stand",
+        "passenger_information_display": "yes",
+        "public_transport": "stop_position",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9928416335,
+      "lat": 11.0204498,
+      "lon": 76.9706401,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "GP Hospital Bus Stop",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9928416338,
+      "lat": 11.0207457,
+      "lon": 76.9706011,
+      "tags": {
+        "bus": "yes",
+        "name": "Iyer Hospital Bus Stop",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12474070991,
+      "lat": 10.9885987,
+      "lon": 76.961668,
+      "tags": {
+        "addr:district": "Coimbatore",
+        "addr:postcode": "641008",
+        "addr:street": "South Ukkadam",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Ukkadam Bus Stand",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13326713960,
+      "lat": 10.9975744,
+      "lon": 76.9666202,
+      "tags": {
+        "local_ref": "1",
+        "name": "Coimbatore Junction",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13326713961,
+      "lat": 10.9974636,
+      "lon": 76.9664656,
+      "tags": {
+        "local_ref": "2",
+        "name": "Coimbatore Junction",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13638915821,
+      "lat": 11.017291,
+      "lon": 76.9581509,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Power House Bus stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13638915944,
+      "lat": 11.0201398,
+      "lon": 76.9677452,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kalyan Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13638917285,
+      "lat": 11.0167128,
+      "lon": 76.9572417,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sivanandha Colony",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13638927296,
+      "lat": 11.0192472,
+      "lon": 76.9596621,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Power House TataBad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13638936117,
+      "lat": 11.0193974,
+      "lon": 76.9597554,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Power House Tatabad",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13651428039,
+      "lat": 11.0202229,
+      "lon": 76.9546147,
+      "tags": {
+        "addr:city": "\u0b95\u0bcb\u0baf\u0bae\u0bcd\u0baa\u0bc1\u0ba4\u0bcd\u0ba4\u0bc2\u0bb0\u0bcd",
+        "addr:district": "Coimbatore",
+        "addr:postcode": "641001",
+        "addr:street": "Sivanandha Colony",
+        "name": "Coimbatore North",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13651447245,
+      "lat": 11.0167176,
+      "lon": 76.9564775,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sivanandha Colony",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14301530021,
+      "lat": 11.0029847,
+      "lon": 76.9692559,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14303949748,
+      "lat": 11.0026603,
+      "lon": 76.9691698,
+      "tags": {
+        "bus": "yes",
+        "public_transport": "platform"
+      }
+    }
+  ]
+}

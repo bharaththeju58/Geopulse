@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.pyc
+*.dump
+*.sql
+*.bak
+*.tmp
+/datasets/processed/buildings/coimbatore_district_buildings_from_pbf.geojson
+/datasets/raw/ghsl/GHS_POP_E2025_GLOBE_R2023A_4326_3ss_V1_0_R8_C26.tif

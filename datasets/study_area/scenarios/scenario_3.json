@@ -1,0 +1,56 @@
+{
+  "id": "scenario-3",
+  "number": "Scenario 03",
+  "title": "Waterbody and Hazard-Sensitive Development",
+  "description": "Compare proposals near waterbodies and drainage features using verified hazard data where available.",
+  "category": "Environmental & Hazard Resilience",
+  "objective": "Examine waterbody proximity as an environmental sensitivity indicator, quantify green-space overlap, and check verified flood-susceptibility intersections without conflating proximity with confirmed flood risk.",
+  "study_focus": "Ukkadam Lake & Valaan Kulam Corridor",
+  "is_illustrative_proposal": true,
+  "required_datasets": [
+    "waterbodies",
+    "green_spaces",
+    "buildings",
+    "hazard_zones"
+  ],
+  "limitations": [
+    "Conceptual demonstration footprints near mapped OSM waterbodies; not approved projects.",
+    "Waterbody proximity indicates environmental sensitivity only and must not be interpreted as confirmed flood exposure without verified hazard data."
+  ],
+  "plan_a": {
+    "name": "Scenario 3 · Plan A (Lake-Adjacent Footprint)",
+    "proposal_type": "development_zone",
+    "summary": "Footprint positioned directly north of Valaan Kulam / Ukkadam Lake to evaluate riparian buffer sensitivity.",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [76.9610, 10.9912],
+          [76.9665, 10.9912],
+          [76.9665, 10.9952],
+          [76.9610, 10.9952],
+          [76.9610, 10.9912]
+        ]
+      ]
+    },
+    "station_locations": []
+  },
+  "plan_b": {
+    "name": "Scenario 3 · Plan B (Setback-Adjusted Footprint)",
+    "proposal_type": "development_zone",
+    "summary": "Setback-adjusted footprint shifted north away from lake boundaries to test reduced environmental sensitivity.",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [76.9605, 10.9968],
+          [76.9660, 10.9968],
+          [76.9660, 11.0005],
+          [76.9605, 11.0005],
+          [76.9605, 10.9968]
+        ]
+      ]
+    },
+    "station_locations": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "scenario-2",
+  "number": "Scenario 02",
+  "title": "Sustainable Residential Development",
+  "description": "Compare two potential residential development areas and their social and environmental effects.",
+  "category": "Urban Growth & Land Use",
+  "objective": "Assess existing building footprint overlap, estimated population exposure, and green-space loss between two candidate residential expansion parcels.",
+  "study_focus": "Central-East Residential Zones (Gandhipuram South vs. Race Course Edge)",
+  "is_illustrative_proposal": true,
+  "required_datasets": [
+    "buildings",
+    "green_spaces",
+    "population_grids",
+    "hazard_zones"
+  ],
+  "limitations": [
+    "Conceptual demonstration polygons inside the Coimbatore study extent; not officially zoned development sites.",
+    "Social exposure estimates potential intersection overlap, not confirmed household relocation."
+  ],
+  "plan_a": {
+    "name": "Scenario 2 · Plan A (High-Density Infill Parcel)",
+    "proposal_type": "development_zone",
+    "summary": "Compact urban infill footprint near existing commercial blocks and arterial roads.",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [76.9585, 11.0068],
+          [76.9642, 11.0068],
+          [76.9642, 11.0112],
+          [76.9585, 11.0112],
+          [76.9585, 11.0068]
+        ]
+      ]
+    },
+    "station_locations": []
+  },
+  "plan_b": {
+    "name": "Scenario 2 · Plan B (Lower-Conflict Eastern Parcel)",
+    "proposal_type": "development_zone",
+    "summary": "Eastern parcel designed to test lower building intersection while monitoring green-space sensitivity.",
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [76.9688, 11.0025],
+          [76.9748, 11.0025],
+          [76.9748, 11.0072],
+          [76.9688, 11.0072],
+          [76.9688, 11.0025]
+        ]
+      ]
+    },
+    "station_locations": []
+  }
+}

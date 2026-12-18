@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "name": "coimbatore_study_area",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coimbatore Core & Lake Corridor Study Extent (Project-Defined Clipping Boundary)",
+        "is_official_municipal_boundary": false,
+        "bbox_wgs84": [76.948, 10.985, 76.978, 11.022],
+        "recommended_metric_crs": "EPSG:32643",
+        "note": "Project-defined rectangular study extent covering Central Coimbatore, VOC Park, Gandhipuram, RS Puram, Coimbatore Junction, Valaan Kulam, and Ukkadam Lake. Not an official municipal corporation boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.948, 10.985],
+            [76.978, 10.985],
+            [76.978, 11.022],
+            [76.948, 11.022],
+            [76.948, 10.985]
+          ]
+        ]
+      }
+    }
+  ]
+}

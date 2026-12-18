@@ -1,0 +1,60 @@
+{
+  "id": "scenario-1",
+  "number": "Scenario 01",
+  "title": "Transit Corridor Optimization",
+  "description": "Compare two proposed transit alignments and station arrangements across Central Coimbatore.",
+  "category": "Mobility & Transit",
+  "objective": "Evaluate population proximity within 500m of proposed stations against existing transit coverage, building footprint intersections, and urban green-space trade-offs.",
+  "study_focus": "Central Coimbatore Arterial Spine (RS Puram – Gandhipuram – Town Hall)",
+  "is_illustrative_proposal": true,
+  "required_datasets": [
+    "buildings",
+    "roads",
+    "existing_stations",
+    "population_grids",
+    "green_spaces",
+    "hazard_zones"
+  ],
+  "limitations": [
+    "Conceptual demonstration geometries within the verified Coimbatore study extent; not an official transit alignment.",
+    "500m station buffers estimate proximity coverage, not pedestrian network travel times."
+  ],
+  "plan_a": {
+    "name": "Scenario 1 · Plan A (Central Arterial Spine)",
+    "proposal_type": "transit_corridor",
+    "summary": "Follows the dense central commercial corridor between RS Puram and Gandhipuram.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [76.9515, 11.0065],
+        [76.9575, 11.0102],
+        [76.9642, 11.0138],
+        [76.9688, 11.0182]
+      ]
+    },
+    "station_locations": [
+      { "name": "Plan A Station 1 (RS Puram East)", "coordinates": [76.9522, 11.0069] },
+      { "name": "Plan A Station 2 (Cross Cut West)", "coordinates": [76.9610, 11.0121] },
+      { "name": "Plan A Station 3 (Gandhipuram Hub)", "coordinates": [76.9682, 11.0176] }
+    ]
+  },
+  "plan_b": {
+    "name": "Scenario 1 · Plan B (Southern Civic Bypass Alignment)",
+    "proposal_type": "transit_corridor",
+    "summary": "Routes south of VOC Park toward Coimbatore Junction and Race Course to test underserved station coverage.",
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [76.9518, 10.9992],
+        [76.9598, 10.9985],
+        [76.9675, 11.0022],
+        [76.9735, 11.0085]
+      ]
+    },
+    "station_locations": [
+      { "name": "Plan B Station 1 (Town Hall North)", "coordinates": [76.9530, 10.9990] },
+      { "name": "Plan B Station 2 (Junction Link)", "coordinates": [76.9635, 11.0002] },
+      { "name": "Plan B Station 3 (Race Course East)", "coordinates": [76.9725, 11.0074] }
+    ]
+  }
+}
