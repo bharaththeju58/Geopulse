@@ -49,3 +49,10 @@ app.include_router(proposals.router)
 app.include_router(simulate.router)
 app.include_router(compare.router)
 app.include_router(ai.router)
+@app.get("/")
+async def root():
+    return {
+        "message": "GeoPulse API is running successfully!",
+        "status": "Live",
+        "docs": "/docs"
+    }
