@@ -56,3 +56,6 @@ async def root():
         "status": "Live",
         "docs": "/docs"
     }
+@app.get("/health")
+async def simple_health():
+    return {"status": "ok"}
