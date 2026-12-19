@@ -1,3 +1,4 @@
+
 from __future__ import annotations
 
 from collections.abc import Generator
@@ -11,13 +12,27 @@ class Base(DeclarativeBase):
     pass
 
 
+# Explicitly use psycopg 3
+database_url = DATABASE_URL
+
+if database_url.startswith("postgresql://"):
+    database_url = database_url.replace(
+        "postgresql://",
+        "postgresql+psycopg://",
+        1,
+    )
+
 engine = create_engine(
-    DATABASE_URL,
+    database_url,
     pool_pre_ping=True,
     future=True,
 )
 
-SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
+SessionLocal = sessionmaker(
+    bind=engine,
+    autoflush=False,
+    autocommit=False,
+)
 
 
 def get_db() -> Generator[Session, None, None]:
@@ -33,7 +48,9 @@ def verify_database_connection() -> tuple[bool, str | None, str | None]:
     try:
         with engine.connect() as conn:
             conn.execute(text("SELECT 1"))
-            postgis_version = conn.execute(text("SELECT PostGIS_Version()")).scalar()
+            postgis_version = conn.execute(
+                text("SELECT PostGIS_Version()")
+            ).scalar()
             return True, str(postgis_version), None
     except Exception as exc:  # noqa: BLE001
         return False, None, str(exc)
